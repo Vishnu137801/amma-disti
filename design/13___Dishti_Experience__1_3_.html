@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dishti Experience (1/3) — Amma Dishti</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d477e8aab8cd9f14===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FFF9ED',
+        'on-surface': '#27332F',
+        'on-surface-variant': '#57625C',
+        'surface-container-low': '#FFFBF3',
+        'surface-container': '#FFF2D5',
+        'surface-container-high': '#F7E6C1',
+        'primary': '#12675C',
+        'on-primary': '#FFFFFF',
+        'primary-deep': '#07594F',
+        'on-primary-deep': '#FFFFFF',
+        'primary-container': '#D4EFEA',
+        'on-primary-container': '#003731',
+        'secondary': '#E7A52A',
+        'on-secondary': '#281800',
+        'secondary-container': '#FFEEDA',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#F39A24',
+        'on-tertiary': '#2C1700',
+        'tertiary-container': '#FFEEE0',
+        'on-tertiary-container': '#492900',
+        'outline': '#F0DFB9',
+        'outline-variant': '#E4CC97',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410002',
+        'success': '#12675C',
+        'on-success': '#FFFFFF',
+        'warning': '#895200',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEE0',
+        'on-warning-container': '#492900',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'telugu-headline': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'telugu-title': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'telugu-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'ritual-orbit': '1800ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'ritual-orbit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'ritual-orbit': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Telugu:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <main class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col justify-between pb-6">
+    <!-- Top Toolbar: Sound, Pause, Restart, Close -->
+    <header class="px-page-margin pt-4 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <button id="sound-btn" type="button" aria-label="Toggle Amma&#39;s voice sound" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline text-primary-deep hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+        </button>
+
+        <button id="pause-top-btn" type="button" aria-label="Pause ritual" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline text-primary-deep hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+        </button>
+
+        <a href="../13-dishti-experience/DishtiExperience.html" aria-label="Restart ritual" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline text-primary-deep hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">replay</span>
+        </a>
+      </div>
+
+      <!-- Orange Round Counter Badge -->
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-tertiary text-on-tertiary shadow-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">ONE 1/3</span>
+      </div>
+
+      <a href="../05-home-rituals/HomeRituals.html" aria-label="Close ritual and return home" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline text-primary-deep hover:bg-surface-container-high">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </a>
+    </header>
+
+    <!-- Instruction Heading -->
+    <section class="px-page-margin pt-3 text-center flex flex-col items-center gap-0.5">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary-deep">
+        Around your head
+      </h1>
+      <p lang="te" data-design-text-token="telugu-title" class="font-body text-telugu-title text-primary" style="font-family: &#39;Noto Sans Telugu&#39;, sans-serif;">
+        తల చుట్టూ
+      </p>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+        Circle it three times.
+      </p>
+    </section>
+
+    <!-- Centerpiece: Illustrated Character + Integrated Amma Portrait + Orbit Path -->
+    <section class="px-page-margin flex-1 flex items-center justify-center relative py-2">
+      <!-- Left / Right Direction Labels -->
+      <span data-design-text-token="label-md" class="absolute left-4 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-surface-container border border-outline text-primary-deep font-label text-label-md">
+        Left
+      </span>
+      <span data-design-text-token="label-md" class="absolute right-4 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-surface-container border border-outline text-primary-deep font-label text-label-md">
+        Right
+      </span>
+
+      <!-- Character Stage Container -->
+      <div class="relative w-64 h-80 flex items-center justify-center">
+        <!-- Full-body Traditional Woman Illustration -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMiJJFC0Xz_jOko7GI_RtGilxeJ_58lJMqa4Qw0Lnm4JzYRKOZk1hwZSheLgMlIp55VuvjgMwsOw9yOLTvtUtI-oA4ctod4s62_e20iddODFSkBGK6I6u1Gr80ULoxBcs1OgPRhBJYzHAkC0Qxny3QoITRzMXAevi5fO9Tjje9JLW2yMqmy0zZUZTx_3xD_5NbiVjhKtoYDHlTDEQTUctqvFpehAM93rayKd0R14PqY0uYpBiOLEwJwTQ" alt="Traditional South Indian woman standing in teal saree and pink blouse" class="w-full h-full object-contain rounded-2xl" data-stitch-original-src="0115ec5802a53274===../../images/dishti_woman_body.jpg">
+
+        <!-- Dotted Circular Path Around Head -->
+        <svg viewBox="0 0 200 200" class="absolute -top-2 left-1/2 -translate-x-1/2 w-44 h-44 pointer-events-none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="100" cy="92" r="72" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 6" class="text-tertiary"></circle>
+          <!-- Directional Dots -->
+          <circle cx="100" cy="20" r="4.5" class="fill-secondary"></circle>
+          <circle cx="172" cy="92" r="4.5" class="fill-tertiary"></circle>
+          <circle cx="28" cy="92" r="3.5" class="fill-outline-variant"></circle>
+        </svg>
+
+        <!-- Integrated Amma Circular Face Portrait inside Character Head -->
+        <div class="absolute top-6 left-1/2 -translate-x-1/2 w-20 h-20 rounded-full border-4 border-tertiary bg-surface-container overflow-hidden shadow-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0c5H6TroPCWiOmYXnYdjsSC1N2ChOQ2eR2I8_y6TlUzQ2sZ6rSs0jrRR89pqONfTxQckNUg2HEM_8CkuWAN9hb-wZNnW2JGbv3gBaWWV4UQ1_cqUTL3SefFw_8hdFjIWOXnGBHkjutpFWKYEx--1wmPY-ZxhCga4l9ICPCynQHMJWOsctEhPNxEuWHKYNh3LEuP_83-HdJTQFiGQIHh7HX7mcRDoegFdogf0pzDcY3zhKL-Qtuw" alt="Amma&#39;s face integrated into the character" class="w-full h-full object-cover" data-stitch-original-src="4ccb6215dd6c3102===../../images/amma_portrait.jpg">
+        </div>
+
+        <!-- Ritual Object at 1/3 Orbit Position (Top-Right Starting Arc) -->
+        <div class="absolute top-6 right-5 flex flex-col items-center gap-1">
+          <div class="w-12 h-12 rounded-full border-2 border-secondary bg-surface shadow-md overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0yU_826QcQZ8ZvyfT1Bc7t6TAgFAfJI_PWlVEgTh1hNuNmrhKYoY2D_WgP5r2Q80NnMlFwQ8Lo9IKWWFLg-E2yWQqT7Y-a8ey7b974LoUoWendWfrE7JoZmuLLmN7QaQ67NE8TLFkEpDSC9xLOOCHndSWPId35oklSAborKTcBuppAOCIIi2wj5ouEdRB85M21M346GPp5VRP6wHEw65ZTt65jBF01gaRuXlujCN0K1nnR9xPS0U9dEmOx9mz1A" alt="Coconut and camphor" class="w-full h-full object-cover" data-stitch-original-src="9e20459808e7781e===../../images/ritual_coconut_camphor.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Progress & Stage Controls -->
+    <footer class="px-page-margin flex flex-col gap-3">
+      <!-- Stage Indicator & Progress Bar -->
+      <div class="rounded-xl bg-surface-container border border-outline p-3.5 flex flex-col gap-2.5 shadow-sm">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary-deep">
+            Stage 1 of 5 • Head Rotation
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-tertiary-container tabular-nums">
+            1 / 3
+          </span>
+        </div>
+
+        <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+          <div class="w-1/5 h-full rounded-full bg-primary"></div>
+        </div>
+
+        <div class="flex flex-col gap-0.5">
+          <p lang="te" data-design-text-token="telugu-body" class="font-body text-telugu-body text-primary-deep" style="font-family: &#39;Noto Sans Telugu&#39;, sans-serif;">
+            ముందు తల చుట్టూ మూడు సార్లు తిప్పు.
+          </p>
+          <p id="status-instruction" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            First circle: gently move clockwise around your head.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pause/Resume & Next Rotation Controls -->
+      <div class="grid grid-cols-2 gap-3">
+        <button id="pause-main-btn" type="button" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-full bg-surface-container border border-outline text-primary-deep font-label text-label-lg hover:bg-surface-container-high">
+          <span id="pause-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+          <span id="pause-label" data-design-text-token="label-lg">Pause</span>
+        </button>
+
+        <a href="../13b-dishti-state-2/DishtiState2.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-primary-deep">
+          <span data-design-text-token="label-lg">Next (2/3)</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      let paused = false;
+      let muted = false;
+      const pauseBtn = document.getElementById('pause-main-btn');
+      const pauseTopBtn = document.getElementById('pause-top-btn');
+      const pauseIcon = document.getElementById('pause-icon');
+      const pauseLabel = document.getElementById('pause-label');
+      const soundBtn = document.getElementById('sound-btn');
+
+      function togglePause() {
+        paused = !paused;
+        pauseIcon.textContent = paused ? 'play_arrow' : 'pause';
+        pauseLabel.textContent = paused ? 'Resume' : 'Pause';
+        pauseTopBtn.querySelector('.material-symbols-outlined').textContent = paused ? 'play_arrow' : 'pause';
+      }
+
+      pauseBtn.addEventListener('click', togglePause);
+      pauseTopBtn.addEventListener('click', togglePause);
+      soundBtn.addEventListener('click', () => {
+        muted = !muted;
+        soundBtn.querySelector('.material-symbols-outlined').textContent = muted ? 'volume_off' : 'volume_up';
+      });
+    })();
+  </script>
+
+
+</body></html>
